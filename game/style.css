@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101c2c; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif; color: #f4e8cf;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #2b4a68 0%, transparent 60%),
+    linear-gradient(#0d1826, #13283d 55%, #0b1622);
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#lake {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#fallback { display: none; text-align: center; }
+noscript + #fallback { display: block; }
